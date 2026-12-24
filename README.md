@@ -18,19 +18,19 @@
 
 打开 **自定义模型 → 自定义 API → 新建渠道**，填入服务商提供的接口地址和密钥，选择对应的协议与模型。回到画布，就可以分别给文字、图片和视频节点选模型。
 
-![自定义模型面板，按渠道查看已启用的文字、图片和视频模型](https://raw.githubusercontent.com/lyyu6694/FairyCanvas-Desktop/adc2994c27e0d970215f1bdbe3380cd82656e917/media/studio.webp)
+![自定义模型面板，按渠道查看已启用的文字、图片和视频模型](https://raw.githubusercontent.com/lyyu6694/FairyCanvas-Desktop/62853c1062f55ce67c6a0ca07464b03f5017de5b/media/studio.webp)
 
 ### 先看一幕，再决定下一幕
 
 祠堂的门开了。先让观众看见门外的人，还是让脚步声先响起来？在 **TV Show** 里逐幕预览，把不同的走向留在故事线上。选好这一版，锁定章节，再按定稿做分镜。
 
-![故事线从同一幕分出几种走向，可沿着关键画面继续推演](https://raw.githubusercontent.com/lyyu6694/FairyCanvas-Desktop/adc2994c27e0d970215f1bdbe3380cd82656e917/media/story.webp)
+![故事线从同一幕分出几种走向，可沿着关键画面继续推演](https://raw.githubusercontent.com/lyyu6694/FairyCanvas-Desktop/62853c1062f55ce67c6a0ca07464b03f5017de5b/media/story.webp)
 
 ### 让同一个角色走过不同镜头
 
 在 **一键成片** 里整理角色、场景和道具。人物转身、镜头切近，或下一集又回到同一间祠堂，都可以沿用原来的参考图。
 
-![左侧是本章的角色、道具和场景，右侧是用这组素材做出的十二张分镜](https://raw.githubusercontent.com/lyyu6694/FairyCanvas-Desktop/adc2994c27e0d970215f1bdbe3380cd82656e917/media/film.webp)
+![左侧是本章的角色、道具和场景，右侧是用这组素材做出的十二张分镜](https://raw.githubusercontent.com/lyyu6694/FairyCanvas-Desktop/62853c1062f55ce67c6a0ca07464b03f5017de5b/media/film.webp)
 
 ### 在画布上比较远景和特写
 
