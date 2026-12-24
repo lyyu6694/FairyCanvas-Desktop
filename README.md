@@ -1,41 +1,47 @@
-<div align="center">
+<p align="center">
+  <a href="https://fairycanvas.xianren001.com/desktop"><img src="media/hero.webp" width="100%" alt="FairyCanvas · 把脑海里的画面直接拍成电影。"></a>
+</p>
 
-# FairyCanvas Desktop
+<p align="center">
+  <a href="https://github.com/lyyu6694/FairyCanvas-Desktop/releases/latest/download/FairyCanvas-macOS-arm64.dmg"><img src="media/mac.png" width="258" alt="下载 Mac 版，适用于 Apple Silicon，macOS 13 及以上"></a>
+  <a href="https://github.com/lyyu6694/FairyCanvas-Desktop/releases/latest/download/FairyCanvas-Windows-x64-Setup.exe"><img src="media/windows.png" width="258" alt="下载 Windows 版，适用于 Windows 10 或 11，x64"></a>
+  <a href="https://fairycanvas.xianren001.com/"><img src="media/web.png" width="258" alt="打开网页版，在浏览器中直接创作"></a>
+</p>
 
-**把故事、参考图和每一个镜头，放在同一张画布上。**
+<p align="center">
+  <a href="https://fairycanvas.xianren001.com/desktop">查看官网演示</a>　 ·　 <a href="https://github.com/lyyu6694/FairyCanvas-Desktop/releases/latest">本次更新</a>
+</p>
 
-[下载 Mac 版](https://github.com/lyyu6694/FairyCanvas-Desktop/releases/latest/download/FairyCanvas-macOS-arm64.dmg)　·　[下载 Windows 版](https://github.com/lyyu6694/FairyCanvas-Desktop/releases/latest/download/FairyCanvas-Windows-x64-Setup.exe)
+**FairyCanvas 是一张用来拍短片的画布。** 你可以从一章小说开始，也可以只拖入一张人物照。写对白、画角色、做视频，每一步都能用自己熟悉的模型。
 
-[官网与实景预览](https://fairycanvas.xianren001.com/desktop)　 ·　[版本记录与文件校验](https://github.com/lyyu6694/FairyCanvas-Desktop/releases)　 ·　[打开网页版](https://fairycanvas.xianren001.com/)
+### 接入你常用的模型
 
-</div>
+打开 **自定义模型 → 自定义 API → 新建渠道**，填入服务商提供的接口地址和密钥，选择对应的协议与模型。回到画布，就可以分别给文字、图片和视频节点选模型。
 
-## 从一个想法到一组镜头
+![自定义模型面板，按渠道查看已启用的文字、图片和视频模型](media/studio.webp)
 
-假如你在做一段雨夜重逢的短片，可以先把街景、人物和一句对白放上画布。把同一张人物参考图连到两个镜头，分别试试远景和特写。想换一个构图，断开那条连线，原图和两个镜头都会留下。
+### 先看一幕，再决定下一幕
 
-| 想做什么 | 在 FairyCanvas 里 |
-| --- | --- |
-| 用熟悉的模型创作 | 在「自定义模型」里接入兼容的 API，在画布上为写作、出图和视频选择不同的模型。 |
-| 让角色和场景前后连贯 | 把角色、场景和道具存成可复用的参考素材，按镜头连接，随时对照。 |
-| 把文字改编成短片 | 在 TV Show 里逐幕预览，调整故事走向。锁定章节后按定稿规划分镜，确认后再生成。 |
-| 延续已有项目 | 将网页版项目下载到桌面，在本机接着编辑，也可以直接拖入电脑里的图片和视频。 |
+祠堂的门开了。先让观众看见门外的人，还是让脚步声先响起来？在 **TV Show** 里逐幕预览，把不同的走向留在故事线上。选好这一版，锁定章节，再按定稿做分镜。
 
-## 第一次接入自己的模型
+![故事线从同一幕分出几种走向，可沿着关键画面继续推演](media/story.webp)
 
-1. 登录桌面端，打开 **自定义模型 → 自定义 API**。
-2. 添加渠道，按服务商提供的信息填写接口地址和密钥，选择匹配的协议与模型。
-3. 回到画布，新建对应类型的节点，选择刚接入的模型。建议先用一张参考图试一个镜头。
+### 让同一个角色走过不同镜头
 
-请只使用你信任的服务。可用功能取决于模型与接口协议，调用费用按所用服务的规则计算。请勿在公开页面提交密钥或作品隐私信息。
+在 **一键成片** 里整理角色、场景和道具。人物转身、镜头切近，或下一集又回到同一间祠堂，都可以沿用原来的参考图。
 
-## 选择安装包
+![左侧是本章的角色、道具和场景，右侧是用这组素材做出的十二张分镜](media/film.webp)
 
-| 系统 | 安装包 | 安装前请注意 |
-| --- | --- | --- |
-| macOS 13 及以上 · Apple Silicon | [下载 .dmg](https://github.com/lyyu6694/FairyCanvas-Desktop/releases/latest/download/FairyCanvas-macOS-arm64.dmg) | 当前版本未经 Apple 公证，系统可能阻止打开。 |
-| Windows 10 / 11 · x64 | [下载 .exe](https://github.com/lyyu6694/FairyCanvas-Desktop/releases/latest/download/FairyCanvas-Windows-x64-Setup.exe) | 试用版尚未签名，安装时可能显示「未知发布者」。 |
+### 在画布上比较远景和特写
 
-这是 FairyCanvas 桌面端的官方备用下载仓库。安装包与[官网](https://fairycanvas.xianren001.com/desktop)一致，可在[最新版本](https://github.com/lyyu6694/FairyCanvas-Desktop/releases/latest)核对 SHA-256。更新前请先保存项目。
+把同一张角色图连到两个镜头，一个看清整座祠堂，一个只拍伸向牌位的手。把两版并排放好，看看在哪一刻切近景。想换一张参考图，选中连线按 **Delete** 就能断开，两端的内容都会保留。
 
-GitHub 自动生成的 `Source code` 压缩包仅含本页介绍。安装请选上方的 `.dmg` 或 `.exe`。
+![无限画布从左到右排开角色与场景、分镜表、镜头画面和视频节点](media/canvas.webp)
+
+### 在电脑上接着做
+
+- **[下载 Mac 版](https://github.com/lyyu6694/FairyCanvas-Desktop/releases/latest/download/FairyCanvas-macOS-arm64.dmg)**　适用于搭载 Apple Silicon 的 Mac，需 macOS 13 或更高版本。打开 DMG，将 FairyCanvas 拖入「应用程序」。
+- **[下载 Windows 版](https://github.com/lyyu6694/FairyCanvas-Desktop/releases/latest/download/FairyCanvas-Windows-x64-Setup.exe)**　适用于 Windows 10 / 11（x64）。打开安装器，点「浏览」选择安装位置。
+- **[打开网页版](https://fairycanvas.xianren001.com/)**　已有网页项目也可以下载到电脑，继续编辑原来的画布。
+
+更新前请先保存作品并退出应用。自定义 API 的可用功能和费用由所接入的服务商决定。
