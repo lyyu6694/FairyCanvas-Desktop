@@ -1,9 +1,9 @@
 <h1 align="center"><img src="https://cdn.jsdelivr.net/gh/lyyu6694/FairyCanvas-Desktop@1ab55f01ea38c31a6f028f365ca91654d5f465b8/media/fairycanvas.png" width="52" alt="" height="52" align="absmiddle"> FairyCanvas</h1>
 
 <p align="center">
-  <a href="https://github.com/lyyu6694/FairyCanvas-Desktop/releases/latest/download/FairyCanvas-macOS-arm64.dmg"><img src="https://cdn.jsdelivr.net/gh/lyyu6694/FairyCanvas-Desktop@1ab55f01ea38c31a6f028f365ca91654d5f465b8/media/badge-mac.png" width="78" alt="Download for macOS, Apple Silicon"></a>
-  <a href="https://github.com/lyyu6694/FairyCanvas-Desktop/releases/latest/download/FairyCanvas-Windows-x64-Setup.exe"><img src="https://cdn.jsdelivr.net/gh/lyyu6694/FairyCanvas-Desktop@1ab55f01ea38c31a6f028f365ca91654d5f465b8/media/badge-windows.png" width="96" alt="Download for Windows x64"></a>
-  <a href="https://fairycanvas.xianren001.com/"><img src="https://cdn.jsdelivr.net/gh/lyyu6694/FairyCanvas-Desktop@1ab55f01ea38c31a6f028f365ca91654d5f465b8/media/badge-web.png" width="62" alt="Open FairyCanvas on the web"></a>
+  <a href="https://github.com/lyyu6694/FairyCanvas-Desktop/releases/latest/download/FairyCanvas-macOS-arm64.dmg"><img src="https://cdn.jsdelivr.net/gh/lyyu6694/FairyCanvas-Desktop@1ab55f01ea38c31a6f028f365ca91654d5f465b8/media/badge-mac.png" width="75" alt="Download for macOS, Apple Silicon"></a>
+  <a href="https://github.com/lyyu6694/FairyCanvas-Desktop/releases/latest/download/FairyCanvas-Windows-x64-Setup.exe"><img src="https://cdn.jsdelivr.net/gh/lyyu6694/FairyCanvas-Desktop@1ab55f01ea38c31a6f028f365ca91654d5f465b8/media/badge-windows.png" width="92" alt="Download for Windows x64"></a>
+  <a href="https://fairycanvas.xianren001.com/"><img src="https://cdn.jsdelivr.net/gh/lyyu6694/FairyCanvas-Desktop@1ab55f01ea38c31a6f028f365ca91654d5f465b8/media/badge-web.png" width="60" alt="Open FairyCanvas on the web"></a>
 </p>
 
 <p align="center">
@@ -38,7 +38,7 @@ The door to the ancestral hall opens. Do we see the stranger first, or hear foot
   <img src="https://cdn.jsdelivr.net/gh/lyyu6694/FairyCanvas-Desktop@1ab55f01ea38c31a6f028f365ca91654d5f465b8/media/story.webp" width="100%" alt="Two branches of a scene in the story editor">
 </p>
 
-### Keep characters consistent
+### One cast, many shots
 
 Save the character, setting, and props as references. Use the same images for a wide shot of the hall and a close-up of a hand reaching for an ancestral tablet. To swap a reference, select its connection and press **Delete**. Both nodes stay on the canvas.
 

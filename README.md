@@ -1,9 +1,9 @@
 <h1 align="center"><img src="https://cdn.jsdelivr.net/gh/lyyu6694/FairyCanvas-Desktop@1ab55f01ea38c31a6f028f365ca91654d5f465b8/media/fairycanvas.png" width="52" alt="" height="52" align="absmiddle"> FairyCanvas</h1>
 
 <p align="center">
-  <a href="https://github.com/lyyu6694/FairyCanvas-Desktop/releases/latest/download/FairyCanvas-macOS-arm64.dmg"><img src="https://cdn.jsdelivr.net/gh/lyyu6694/FairyCanvas-Desktop@1ab55f01ea38c31a6f028f365ca91654d5f465b8/media/badge-mac.png" width="78" alt="下载 macOS 版，适用于 Apple Silicon"></a>
-  <a href="https://github.com/lyyu6694/FairyCanvas-Desktop/releases/latest/download/FairyCanvas-Windows-x64-Setup.exe"><img src="https://cdn.jsdelivr.net/gh/lyyu6694/FairyCanvas-Desktop@1ab55f01ea38c31a6f028f365ca91654d5f465b8/media/badge-windows.png" width="96" alt="下载 Windows x64 版"></a>
-  <a href="https://fairycanvas.xianren001.com/"><img src="https://cdn.jsdelivr.net/gh/lyyu6694/FairyCanvas-Desktop@1ab55f01ea38c31a6f028f365ca91654d5f465b8/media/badge-web.png" width="62" alt="打开网页版"></a>
+  <a href="https://github.com/lyyu6694/FairyCanvas-Desktop/releases/latest/download/FairyCanvas-macOS-arm64.dmg"><img src="https://cdn.jsdelivr.net/gh/lyyu6694/FairyCanvas-Desktop@1ab55f01ea38c31a6f028f365ca91654d5f465b8/media/badge-mac.png" width="75" alt="下载 macOS 版，适用于 Apple Silicon"></a>
+  <a href="https://github.com/lyyu6694/FairyCanvas-Desktop/releases/latest/download/FairyCanvas-Windows-x64-Setup.exe"><img src="https://cdn.jsdelivr.net/gh/lyyu6694/FairyCanvas-Desktop@1ab55f01ea38c31a6f028f365ca91654d5f465b8/media/badge-windows.png" width="92" alt="下载 Windows x64 版"></a>
+  <a href="https://fairycanvas.xianren001.com/"><img src="https://cdn.jsdelivr.net/gh/lyyu6694/FairyCanvas-Desktop@1ab55f01ea38c31a6f028f365ca91654d5f465b8/media/badge-web.png" width="60" alt="打开网页版"></a>
 </p>
 
 <p align="center">
@@ -38,7 +38,7 @@
   <img src="https://cdn.jsdelivr.net/gh/lyyu6694/FairyCanvas-Desktop@1ab55f01ea38c31a6f028f365ca91654d5f465b8/media/story.webp" width="100%" alt="故事线从同一幕分出不同走向，保留每条分支的关键画面">
 </p>
 
-### 换个镜头，沿用同一个角色
+### 换镜头，沿用同一角色
 
 用 **一键成片** 整理角色、场景和道具。拍祠堂全景，再切到伸向牌位的手，两个镜头能沿用同一组参考图。想换一张，选中连线按 **Delete**，两端的节点都会保留。
 
